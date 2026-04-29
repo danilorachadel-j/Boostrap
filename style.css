@@ -14,3 +14,11 @@ body {
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
 }
 
+.login-card h2 {
+    font-weight: 600;
+    color: #2b2929;
+}
+
+btn-primary:hover {
+background-color: #0752c2;
+}
